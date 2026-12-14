@@ -1,0 +1,6 @@
+{
+  "name": "Fah Coffee — สั่งซื้อกาแฟและขนมออนไลน์",
+  "description": "ร้านกาแฟสเปเชียลตี้และเบเกอรี่อบสดใหม่ Fah Coffee สั่งซื้อกาแฟคั่วพิเศษ เครื่องดื่มซิกเนเจอร์ และขนมอบสไตล์ฝรั่งเศสพร้อมปรับแต่งรสชาติและติดตามสถานะคำสั่งซื้อ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
